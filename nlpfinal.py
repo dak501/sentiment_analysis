@@ -9,6 +9,8 @@ import pandas as pd
 import re
 from langdetect import detect
 import nltk
+nltk.download('wordnet')
+
 
 #stopwords
 from nltk.corpus import stopwords
